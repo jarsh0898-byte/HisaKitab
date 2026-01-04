@@ -1,2 +1,2 @@
-# HisaKitab
-Hisakitab PWA - Simple billing app
+# HisabKitab
+Hisabkitab PWA - Simple billing app
